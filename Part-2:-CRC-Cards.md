@@ -22,7 +22,7 @@
 | Receive notifications regarding lottery outcomes | QRCode |
 | Interacts with events for signup, cancel, accept and decline actions | EventList |
 | Scans QR Codes to signup for events | Picture |
-| Allows uploading and removing of pictures |  |
+| Allows uploading and removing of pictures | User |
 
 | Organizer |  |
 | --- | --- |
@@ -34,6 +34,7 @@
 | Allows creating facilities | Facility |
 | Allows creating and updating events | FacilityList |
 | Can see a map view of registered participants | Picture |
+|  | User |
 
 | Admin |  |
 | --- | --- |
@@ -47,6 +48,7 @@
 |  | QRCode |
 |  | Picture |
 |  | PictureList |
+|  | User |
 
 # Functions
 
