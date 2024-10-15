@@ -48,7 +48,7 @@
 |  | Picture |
 |  | PictureList |
 
-# Title 3
+# Functions
 
 | QRCode |  |
 | --- | --- |
@@ -97,6 +97,27 @@
 | Stores all images used in profiles and events | Admin |
 | Allows admin to browse/delete images | Picture |
 
+| EventLottery |  |
+| --- | --- |
+| Randomly chooses event entrants from the waitlist | Event |
+| Changes entrant tags | Entrant |
+| Changes event status | Organizer |
+| Manages logic for event/entrant interaction | Notification |
+
+| Notification |  |
+| --- | --- |
+| Manages the ability for organizer to send notifications to entrants | Entrant |
+| Manages entrant notifications | Organizer |
+| Updates EntrantList after event lottery | Event |
+|  | EntrantList |
+|  | EventLottery |
+
+| MapView |  |
+| --- | --- |
+| Collects geolocations of entrants from a certain event | Entrant |
+|  | Organizer |
+|  | Event |
+
 # Fragments
 
 | EntrantFragment |  |
@@ -136,3 +157,8 @@
 | Show status (Open, Closed, Lottery Complete) | EventList |
 | Allow scanning of QR Codes by users to join an event | QRCode |
 | Allow organizer to modify details of events |  |
+
+| MapViewFragment |  |
+| --- | --- |
+| Uses entrant geolocations from an event to provide a mapview to organizers | MapView |
+|  | Organizer |
