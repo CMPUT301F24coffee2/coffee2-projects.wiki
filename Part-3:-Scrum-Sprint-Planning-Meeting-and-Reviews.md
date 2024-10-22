@@ -4,5 +4,8 @@ Igor - group US's based on the category for optimal choice of work distribution 
 
 # Sprint 1: October 21- October 27
 Igor
--Create a high level plan for UML designs
--Set up all the remaining formatting inside of the Firebase based on prior UML design
+- Create a high level plan for UML designs
+- Create UML designs
+- Set up all the remaining formatting inside of the Firebase based on prior UML design
+- Work on connectors with database with each teammate
+- Design auto-login page with all required logic
