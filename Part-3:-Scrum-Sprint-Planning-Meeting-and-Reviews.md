@@ -1,8 +1,8 @@
-# Sprint 1: October 16 - October 20
+# Sprint 0: October 16 - October 20
 Sandhya- Set up android studio and firebase
 Igor - group US's based on the category for optimal choice of work distribution to meet requirement of part 2 + create a high-level agenda form the the next scum meeting
 
-# Sprint 2: October 21- October 27
+# Sprint 1: October 21- October 27
 Igor
 -Create a high level plan for UML designs
 -Set up all the remaining formatting inside of the Firebase based on prior UML design
