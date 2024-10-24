@@ -9,3 +9,11 @@ Igor
 - Set up all the remaining formatting inside of the Firebase based on prior UML design
 - Work on connectors with database with each teammate
 - Design auto-login page with all required logic
+
+Ethan
+- Finish up Design prototype based on Alex's suggestions
+- Create a colour scheme/guideline to use and add to the colors.xml file in the project
+- Work on frontend UI
+- Work on deterministic image generation
+- Work on organizer side of the UI
+- Create events page, and add functionality for creating events
