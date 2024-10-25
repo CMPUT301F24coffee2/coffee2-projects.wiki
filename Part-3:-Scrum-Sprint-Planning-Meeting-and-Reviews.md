@@ -17,3 +17,8 @@ Ethan
 - Work on deterministic image generation
 - Work on organizer side of the UI
 - Create events page, and add functionality for creating events
+
+Sandhya
+-Work on the UI for the Entrant page 
+-Work on the UI for the "Enter as" page
+-Work on the base classes User and Event
