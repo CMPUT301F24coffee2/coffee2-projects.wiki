@@ -22,7 +22,7 @@ Ethan
 - Create events page, and add functionality for creating events
 
 Sandhya
-- Work on the UI for the Entrant page 
+- Work on the UI for the Entrant page includes-Signup page, Waitlist page and Profile page
 - Work on the UI for the "Enter as" page
 - Work on the base classes User and Event
 
