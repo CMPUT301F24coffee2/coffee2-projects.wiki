@@ -32,3 +32,12 @@ David
 - Work on allowing the Entrant to receive notifications when chosen or not chosen from the waiting list.
 - Work on allowing the Entrant to opt out of receiving notifications from organizers and admin.
 
+# Sprint 2: October 27- November 3
+<details>
+<summary>Sprint Review: What everyone was able to do in the previous week</summary>
+
+
+</details>
+
+
+
