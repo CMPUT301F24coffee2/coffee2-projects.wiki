@@ -49,4 +49,6 @@ Ethan
 - Created Deterministic Image Generation, takes in a String and returns a Bitmap Image.
 - Changes to Figma based on TA Alex's feedback
 
+# This week's plan
+
 
