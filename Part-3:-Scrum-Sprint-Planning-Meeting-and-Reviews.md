@@ -33,7 +33,7 @@ David
 - Work on allowing the Entrant to opt out of receiving notifications from organizers and admin.
 
 # Sprint 2: October 27- November 3
-## Sprint Review: What everyone was able to do in the previous week
+## Sprint Review: Last week's review
 Sandhya
 - Worked on the UI for the entrant page that is signed-up, waitlist & profile and the Enter-as page 
 - Logic for Initial transition from Enter as page to entrant page is set up (Not completed, as we move on we have to pass user ID to the entrant page themselves) 
