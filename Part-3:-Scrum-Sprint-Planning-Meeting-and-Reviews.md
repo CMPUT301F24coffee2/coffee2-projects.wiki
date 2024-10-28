@@ -40,6 +40,13 @@ Sandhya
 - Navigation through the bottom navigation is set up.
 - edit profile logic is there
 
-
+Ethan
+- Created UI for Organizer Elements such as:
+  - My Events
+  - Add Event
+  - Profile
+  - Event Page (Organizer View)
+- Created Deterministic Image Generation, takes in a String and returns a Bitmap Image.
+- Changes to Figma based on TA Alex's feedback
 
 
