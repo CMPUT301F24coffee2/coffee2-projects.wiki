@@ -1,4 +1,4 @@
-##Sprint 0: October 16 - October 20
+## Sprint 0: October 16 - October 20
 Sandhya
 - Set up android studio and firebase
 
