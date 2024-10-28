@@ -1,11 +1,11 @@
-## Sprint 0: October 16 - October 20
+# Sprint 0: October 16 - October 20
 Sandhya
 - Set up android studio and firebase
 
 Igor 
 - group US's based on the category for optimal choice of work distribution to meet requirement of part 2 + create a high-level agenda form the the next scum meeting
 
-## Sprint 1: October 21- October 27
+# Sprint 1: October 21- October 27
 Igor
 - Create a high level plan for UML designs
 - Create UML designs
@@ -32,8 +32,8 @@ David
 - Work on allowing the Entrant to receive notifications when chosen or not chosen from the waiting list.
 - Work on allowing the Entrant to opt out of receiving notifications from organizers and admin.
 
-## Sprint 2: October 27- November 3
-# Sprint Review: What everyone was able to do in the previous week
+# Sprint 2: October 27- November 3
+## Sprint Review: What everyone was able to do in the previous week
 Sandhya
 - Worked on the UI for the entrant page that is signed-up, waitlist & profile and the Enter-as page 
 - Logic for Initial transition from Enter as page to entrant page is set up (Not completed, as we move on we have to pass user ID to the entrant page themselves) 
