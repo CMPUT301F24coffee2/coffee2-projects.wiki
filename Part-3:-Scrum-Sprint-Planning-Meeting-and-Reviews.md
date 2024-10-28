@@ -37,8 +37,11 @@ David
 <summary>Sprint Review: What everyone was able to do in the previous week</summary>
 Sandhya
 - Work on the UI for the entrant page and the Enter-as page 
+
 - Logic for Initial transition from Enter as page to entrant page is set up (Not completed, as we move on we have to pass user ID to the entrant page themselves) 
-- Navigation through bottom navigation is set up. 
+
+- Navigation through bottom navigation is set up.
+ 
 - edit profile logic is there
 
 </details>
