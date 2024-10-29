@@ -104,3 +104,8 @@ Igor
 - Complete the auto-login functionality using device ID
 - Design Notification base class
 - Create connectors for notifications for User and Organizer classes with David
+
+Ethan
+- Assist in database functionality
+- Design Admin UI in tandem with Liqi's backend code
+- Work on QR code functionality
