@@ -32,6 +32,11 @@ David
 - Work on allowing the Entrant to receive notifications when chosen or not chosen from the waiting list.
 - Work on allowing the Entrant to opt out of receiving notifications from organizers and admin.
 
+Sridhar
+- Work on organizer user stories.
+- Work on other base classes and refine them
+- Make some basic UI elements
+
 # Sprint 2: October 27- November 3
 ## Sprint Review: Last week's review
 Sandhya
