@@ -96,8 +96,8 @@ David
 - Work on US 01.04.01 - US 01.04.03
 
 Liqi
--Works on admin's classes and related classes
--works on admin's user stories.
+- Works on admin's classes and related classes
+- works on admin's user stories.
 
 Igor
 - Complete connections between UML classes
