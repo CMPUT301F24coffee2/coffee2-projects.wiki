@@ -72,3 +72,7 @@ Sridhar
 - Finish all of Organizer UI
 - Work on Lottery System
 - Start on User Stories
+
+# Sandhya
+- Work on implementing the db
+- populating the signed up and waitlist events for the user
