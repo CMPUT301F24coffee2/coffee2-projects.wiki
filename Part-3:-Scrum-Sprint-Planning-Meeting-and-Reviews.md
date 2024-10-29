@@ -32,12 +32,6 @@ David
 - Work on allowing the Entrant to receive notifications when chosen or not chosen from the waiting list.
 - Work on allowing the Entrant to opt out of receiving notifications from organizers and admin.
 
-Sridhar
-- Worked on Organizer profile and Facility Profile
-- Successfully integrated Firebase so I can create and upload events to the database
-- Created more base classes and helper classes for EventLists to help with firebase database
-- Refining base classes and MainActivity, plus other fragments.
-
 # Sprint 2: October 27- November 3
 ## Sprint Review: Last week's review
 Sandhya
@@ -54,6 +48,12 @@ Ethan
   - Event Page (Organizer View)
 - Created Deterministic Image Generation, takes in a String and returns a Bitmap Image.
 - Changes to Figma based on TA Alex's feedback
+
+Sridhar
+- Worked on Organizer profile and Facility Profile
+- Successfully integrated Firebase so I can create and upload events to the database
+- Created more base classes and helper classes for EventLists to help with firebase database
+- Refining base classes and MainActivity, plus other fragments.
 
 ## This week's plan
 
