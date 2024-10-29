@@ -66,6 +66,12 @@ Sridhar
 - Created more base classes and helper classes for EventLists to help with firebase database
 - Refining base classes and MainActivity, plus other fragments.
 
+LiqiYIn
+-perfect the admin's classes:
+  -to create more methods to satisfy the admins' requirements
+  -add more classes to make the admin's classes more clear
+-add admin's classes to the project's main code and let them work well
+-add the Firebase so i can test the classes well
 ## This week's plan
 
 Sridhar
@@ -81,3 +87,7 @@ David
 - Finish up working on allowing the Entrant to upload a profile picture.
 - Finish up working on allowing the Entrant to remove a profile picture.
 - Work on US 01.04.01 - US 01.04.03
+
+Liqi
+-Works on admin's classes and related classes
+-works on admin's user stories.
