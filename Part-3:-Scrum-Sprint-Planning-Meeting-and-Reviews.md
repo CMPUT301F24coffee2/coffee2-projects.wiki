@@ -36,6 +36,11 @@ Sridhar
 - Work on organizer user stories.
 - Work on other base classes and refine them
 - Make some basic UI elements
+Liqi
+-worked on admins' user stories
+-Worked on Admin's classes and related classes and methods including:
+   -allow admins to remove events, profiles, images and hash QRcode data
+   -allow admins to browse events, profiles, images and facilities
 
 # Sprint 2: October 27- November 3
 ## Sprint Review: Last week's review
