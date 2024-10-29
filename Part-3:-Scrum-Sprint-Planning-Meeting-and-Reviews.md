@@ -72,7 +72,14 @@ LiqiYIn
   -add more classes to make the admin's classes more clear
 -add admin's classes to the project's main code and let them work well
 -add the Firebase so i can test the classes well
-## This week's plan
+
+Igor
+- Worked on class, methods, and variables planning
+- Created a design for the data pipeline and relations between documents in Firestore
+- Designed UML consisting with 30+ classes and 100+ methods covering ~90% of US's
+- Made and Uploaded templates of sample documents to the Firestore as an example of the data structures we use
+
+# Sprint 2: October 28 - November 4
 
 Sridhar
 - Finish all of Organizer UI
@@ -91,3 +98,9 @@ David
 Liqi
 -Works on admin's classes and related classes
 -works on admin's user stories.
+
+Igor
+- Complete connections between UML classes
+- Complete the auto-login functionality using device ID
+- Design Notification base class
+- Create connectors for notifications for User and Organizer classes with David
