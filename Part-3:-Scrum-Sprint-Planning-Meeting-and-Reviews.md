@@ -67,4 +67,7 @@ Sridhar
 
 ## This week's plan
 
-
+Sridhar
+- Finish all of Organizer UI
+- Work on Lottery System
+- Start on User Stories
