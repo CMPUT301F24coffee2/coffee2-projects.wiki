@@ -76,3 +76,8 @@ Sridhar
 # Sandhya
 - Work on implementing the db
 - populating the signed up and waitlist events for the user
+
+David
+- Finish up working on allowing the Entrant to upload a profile picture.
+- Finish up working on allowing the Entrant to remove a profile picture.
+- Work on US 01.04.01 - US 01.04.03
