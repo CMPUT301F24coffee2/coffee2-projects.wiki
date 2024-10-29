@@ -79,14 +79,14 @@ Igor
 - Designed UML consisting with 30+ classes and 100+ methods covering ~90% of US's
 - Made and Uploaded templates of sample documents to the Firestore as an example of the data structures we use
 
-# Sprint 2: October 28 - November 4
+## Plan for this week
 
 Sridhar
 - Finish all of Organizer UI
 - Work on Lottery System
 - Start on User Stories
 
-# Sandhya
+Sandhya
 - Work on implementing the db
 - populating the signed up and waitlist events for the user
 
