@@ -40,8 +40,8 @@ Sridhar
 Liqi
 - worked on admins' user stories
 - Worked on Admin's classes and related classes and methods including:
-- allow admins to remove events, profiles, images and hash QRcode data
-- allow admins to browse events, profiles, images and facilities
+  - allow admins to remove events, profiles, images and hash QRcode data
+  - allow admins to browse events, profiles, images and facilities
 
 # Sprint 2: October 27- November 3
 ## Sprint Review: Last week's review
