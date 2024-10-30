@@ -67,11 +67,11 @@ Sridhar
 - Refining base classes and MainActivity, plus other fragments.
 
 LiqiYIn
--perfect the admin's classes:
-  -to create more methods to satisfy the admins' requirements
-  -add more classes to make the admin's classes more clear
--add admin's classes to the project's main code and let them work well
--add the Firebase so i can test the classes well
+- perfect the admin's classes:
+  - to create more methods to satisfy the admins' requirements
+  - add more classes to make the admin's classes more clear
+- add admin's classes to the project's main code and let them work well
+- add the Firebase so i can test the classes well
 
 Igor
 - Worked on class, methods, and variables planning
