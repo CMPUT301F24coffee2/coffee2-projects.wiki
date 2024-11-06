@@ -109,3 +109,12 @@ Ethan
 - Assist in database functionality
 - Design Admin UI in tandem with Liqi's backend code
 - Work on QR code functionality
+
+# Sprint 2: November 3- November 8
+## Sprint Review: Last week's review
+Sandhya
+- Was able to make profile work with the database and validation for user profile.
+
+##This week's plan:
+Sandhya:
+- work on testing and javadocs
