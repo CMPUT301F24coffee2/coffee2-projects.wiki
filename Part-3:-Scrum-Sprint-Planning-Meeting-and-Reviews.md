@@ -117,4 +117,4 @@ Sandhya
 
 ## This week's plan:
 Sandhya:
-- work on testing and javadocs
+- work on testing and javadocs and Work on the Admin browse and delete profiles
