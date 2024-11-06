@@ -115,6 +115,6 @@ Ethan
 Sandhya
 - Was able to make profile work with the database and validation for user profile.
 
-##This week's plan:
+## This week's plan:
 Sandhya:
 - work on testing and javadocs
