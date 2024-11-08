@@ -6,5 +6,5 @@ Figma Link: https://www.figma.com/design/qOVb73rVS3znIoW0xXNIIk/UI-Design?node-i
 # Organizer
 ![Organizer (1)](https://github.com/user-attachments/assets/c122fa5a-77ce-4e8b-92f6-38d924f4277e)
 # Admin
-![Admin](https://github.com/user-attachments/assets/9ed1c9ed-8314-4a80-b3b9-6e16bf646941)
+![Admin](https://github.com/user-attachments/assets/60ee9bcb-6134-478d-85dd-b76128518954)
 
